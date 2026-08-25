@@ -1,0 +1,36 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/theme.json",
+  "version": 3,
+  "settings": {
+    "appearanceTools": true,
+    "layout": {
+      "contentSize": "880px",
+      "wideSize": "1320px"
+    },
+    "color": {
+      "defaultPalette": false,
+      "palette": [
+        { "slug": "ink", "name": "Ink", "color": "#11100e" },
+        { "slug": "paper", "name": "Paper", "color": "#f3efe7" },
+        { "slug": "sand", "name": "Sand", "color": "#ded3c0" },
+        { "slug": "brass", "name": "Brass", "color": "#b89258" },
+        { "slug": "white", "name": "Warm White", "color": "#fffdf8" }
+      ]
+    },
+    "typography": {
+      "fluid": true,
+      "fontFamilies": [
+        { "slug": "sans", "name": "Anton Sans", "fontFamily": "Inter, ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" },
+        { "slug": "serif", "name": "Anton Editorial", "fontFamily": "Iowan Old Style, Palatino Linotype, Palatino, Georgia, serif" }
+      ]
+    }
+  },
+  "styles": {
+    "color": { "background": "#f3efe7", "text": "#11100e" },
+    "typography": { "fontFamily": "var:preset|font-family|sans", "lineHeight": "1.65" },
+    "elements": {
+      "heading": { "typography": { "fontFamily": "var:preset|font-family|serif", "fontWeight": "400" } },
+      "link": { "color": { "text": "#8b6937" } }
+    }
+  }
+}
